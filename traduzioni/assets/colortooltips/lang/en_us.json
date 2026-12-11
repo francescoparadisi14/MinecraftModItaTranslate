@@ -1,0 +1,8 @@
+{
+    "colortooltips.config.load_failed": "§c[ColorTooltips] Failed to load §e%s§c, using default values",
+    "colortooltips.config.reload_success": "ColorTooltips configuration reloaded!",
+    "tooltip.colortooltips.rarity.common": "Common",
+    "tooltip.colortooltips.rarity.epic": "Epic",
+    "tooltip.colortooltips.rarity.rare": "Rare",
+    "tooltip.colortooltips.rarity.uncommon": "Uncommon"
+}

@@ -1,0 +1,23 @@
+{
+    "enhancedcelestials2defaultlunarevents.notification.blood_moon.rise": "The \"Blood Moon\" rises... Distant sounds of the undead can be heard...",
+    "enhancedcelestials2defaultlunarevents.notification.blood_moon.set": "The \"Blood Moon\" sets... The undead begin to burn...",
+    "enhancedcelestials2defaultlunarevents.notification.blue_moon.rise": "The \"Blue Moon\" rises... You feel lucky!",
+    "enhancedcelestials2defaultlunarevents.notification.blue_moon.set": "The \"Blue Moon\" sets... You don't feel lucky anymore...",
+    "enhancedcelestials2defaultlunarevents.notification.harvest_moon.rise": "The \"Harvest Moon\" rises... Your crops provide a better harvest.",
+    "enhancedcelestials2defaultlunarevents.notification.harvest_moon.set": "The \"Harvest Moon\" sets...",
+    "enhancedcelestials2defaultlunarevents.notification.super_blood_moon.rise": "The \"Super Blood Moon\" rises... Distant sounds of the undead can be heard...",
+    "enhancedcelestials2defaultlunarevents.notification.super_blood_moon.set": "The \"Super Blood Moon\" sets... The undead begin to burn...",
+    "enhancedcelestials2defaultlunarevents.notification.super_blue_moon.rise": "The \"Super Blue Moon\" rises... You feel very lucky!",
+    "enhancedcelestials2defaultlunarevents.notification.super_blue_moon.set": "The \"Super Blue Moon\" sets... You don't feel very lucky anymore...",
+    "enhancedcelestials2defaultlunarevents.notification.super_harvest_moon.rise": "The \"Super Harvest Moon\" rises... Your crops provide an exceptional harvest.",
+    "enhancedcelestials2defaultlunarevents.notification.super_harvest_moon.set": "The \"Super Harvest Moon\" sets...",
+    "enhancedcelestials2defaultlunarevents.notification.super_moon.rise": "The \"Super Moon\" rises... Slimes begin to spawn nearby.",
+    "enhancedcelestials2defaultlunarevents.notification.super_moon.set": "The \"Super Moon\" sets...",
+    "lunar.event.enhancedcelestials2defaultlunarevents.blood_moon": "Blood Moon",
+    "lunar.event.enhancedcelestials2defaultlunarevents.blue_moon": "Blue Moon",
+    "lunar.event.enhancedcelestials2defaultlunarevents.harvest_moon": "Harvest Moon",
+    "lunar.event.enhancedcelestials2defaultlunarevents.super_blood_moon": "Super Blood Moon",
+    "lunar.event.enhancedcelestials2defaultlunarevents.super_blue_moon": "Super Blue Moon",
+    "lunar.event.enhancedcelestials2defaultlunarevents.super_harvest_moon": "Super Harvest Moon",
+    "lunar.event.enhancedcelestials2defaultlunarevents.super_moon": "Super Moon"
+}
